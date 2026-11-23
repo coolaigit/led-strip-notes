@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR111 and GU10 housings — thermal path, driver space and retrofit fit</title>
+<meta name="description" content="A retrofit lamp housing is a thermal part with an optical part attached. Most of the field failures in AR111 and GU10 replacements trace back to the t">
+<style>
+  body { max-width: 720px; margin: 48px auto; padding: 0 20px;
+         font: 17px/1.7 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: #1a1a1a; background: #fdfdfc; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: .4em; }
+  h2 { font-size: 1.25rem; margin-top: 2em; }
+  a { color: #0b5cad; }
+  ul, ol { padding-left: 1.3em; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#141414; color:#e8e8e8; }
+    a { color:#7ab7ff; }
+  }
+</style>
+</head>
+<body>
+<article>
+<h1>AR111 and GU10 housings — thermal path, driver space and retrofit fit</h1>
+<p>A retrofit lamp housing is a thermal part with an optical part attached. Most of the field failures in AR111 and GU10 replacements trace back to the thermal path being designed after the appearance, rather than with it.</p>
+<h2>Where the heat actually goes</h2>
+<p>In a 12 W GU10 retrofit, roughly two thirds of the input power leaves as heat. The LED junction sits on a MCPCB, which is bolted or bonded to a heat sink, which sits inside a plastic or die-cast body, which is enclosed in a ceiling cut-out with almost no air movement. Every interface in that chain adds resistance: the solder layer, the thermal interface material, the contact between the heat sink and the body, and finally convection into the air pocket above the ceiling.</p>
+<p>The most common cost reduction is replacing a die-cast aluminium body with a thermally conductive plastic one. That can work at 5 to 7 W. At 10 to 12 W in a closed downlight can, junction temperatures climb well past the point where the stated L70 life is valid. Ask for a thermal report with the junction temperature measured in the intended installation — inside the can, at the rated ambient — not on an open bench at 25 °C.</p>
+<p>Die-cast ADC12 / A380 aluminium is the usual choice for AR111 housings. The fins need a vertical orientation in the installed position; a housing with attractive radial fins performs much worse when mounted horizontally in a ceiling because the air can no longer rise through the channels. This is a geometry question, not a material question.</p>
+<h2>GU10 fit is a mechanical tolerance problem</h2>
+<p>GU10 bases are defined by IEC 60061, but the lamp holder in an existing fitting may be ten or fifteen years old. A retrofit with a slightly oversized base diameter or a stiff ceramic-to-plastic transition will either not turn the full quarter-turn, or will stress the holder. Both show up as intermittent contact, which users report as flicker.</p>
+<p>Check three dimensions on the sample before a bulk order: base diameter, pin length, and the shoulder height where the body starts. The last one is what fouls against shallow holders and trim rings. Also confirm the total lamp length — many GU10 retrofits are 5 to 8 mm longer than the halogen lamp they replace, which makes the glass or trim ring impossible to refit.</p>
+<h2>AR111 and driver space</h2>
+<p>AR111 (G53) housings have more room, but the driver still has to go somewhere. Integrating the driver into the rear of the housing simplifies installation and concentrates the heat. Separating it means the luminaire needs a driver compartment, which changes the ceiling depth requirement. For 12 V AR111 retrofits with an external transformer, compatibility with the existing electronic transformer is a real risk: many LED loads draw too little current for the transformer to stay in regulation, producing low-frequency flicker.</p>
+<p>If the product is dimmable, state the dimmer type and the minimum load explicitly. Trailing-edge and leading-edge dimmers behave differently, and a driver that dims cleanly to 10% on one can buzz or drop out at 30% on another.</p>
+<h2>Finishing and corrosion</h2>
+<p>Powder coating thickness on the visible bezel is typically 60 to 100 µm. On the internal heat sink surfaces, any coating at all adds thermal resistance; good designs mask those surfaces. Where a painted bezel meets a bare aluminium heat sink, specify a conversion coating or anodising on the exposed edge — that interface is where galvanic corrosion starts in humid or coastal installations.</p>
+<h2>What to put in a specification</h2>
+<ul>
+<li>Junction temperature measured in the installed can at 35 °C ambient, with the test method named</li>
+<li>Lumen maintenance basis (LM-80 dataset and TM-21 projection), not a bare &quot;50,000 h&quot;</li>
+<li>Base gauge compliance and a physical fit sample in the target holder</li>
+<li>Flicker percentage and PstLM at full output and at minimum dim level</li>
+<li>UGR or beam angle with the actual reflector, not the bare LED</li>
+<li>Finish thickness, salt-spray hours if the site is coastal, and whether heat-sink surfaces are masked</li>
+</ul>
+<p>A housing that checks all six will still be a compromise between cost and light output, but it will be a compromise you can predict rather than one you discover after installation.</p>
+<p>The current version of this write-up, with the exact part numbers, is at <a href="https://illumielectric.com/led-strip-light-manufacturer/led-neon-flex-supplier/" rel="noopener">see details</a>.</p>
+<h2>More notes</h2>
+<ul><li><a href="https://coolaigit.github.io/led-strip-notes/driver-placement-and-isolation-the-enclosure-decisions-that--20261120.html">driver-placement-and-isolation-the-enclosure-decisions-that--20261120.html</a></li><li><a href="https://coolaigit.github.io/led-strip-notes/led-neon-flex-bending-radius-ip-rating-and-the-failures-seen-20261115.html">led-neon-flex-bending-radius-ip-rating-and-the-failures-seen-20261115.html</a></li></ul>
+</article>
+</body>
+</html>
