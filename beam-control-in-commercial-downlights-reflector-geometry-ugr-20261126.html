@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beam control in commercial downlights — reflector geometry, UGR and cut-off</title>
+<meta name="description" content="Two downlights with the same LED, the same driver and the same rated lumens can look completely different in a room. The difference is the reflector a">
+<style>
+  body { max-width: 720px; margin: 48px auto; padding: 0 20px;
+         font: 17px/1.7 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: #1a1a1a; background: #fdfdfc; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: .4em; }
+  h2 { font-size: 1.25rem; margin-top: 2em; }
+  a { color: #0b5cad; }
+  ul, ol { padding-left: 1.3em; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#141414; color:#e8e8e8; }
+    a { color:#7ab7ff; }
+  }
+</style>
+</head>
+<body>
+<article>
+<h1>Beam control in commercial downlights — reflector geometry, UGR and cut-off</h1>
+<p>Two downlights with the same LED, the same driver and the same rated lumens can look completely different in a room. The difference is the reflector and the cut-off geometry in front of the source.</p>
+<h2>Beam angle is not a single number</h2>
+<p>A datasheet beam angle is usually the full width at half maximum (FWHM) of the intensity distribution. Two optics with a nominal 36° beam can have very different field and spill distributions: one has a hard edge and almost no light beyond 50°, the other has a broad soft shoulder that washes the ceiling. In a retail fit-out the second one reads as &quot;brighter&quot; even though the measured illuminance on the task plane is identical.</p>
+<p>Ask for the polar intensity curve, not just the beam angle. The shape outside FWHM is where glare and spill come from.</p>
+<h2>UGR depends on the room, not only on the luminaire</h2>
+<p>The Unified Glare Rating is calculated for a specific room geometry, observer position and luminaire layout. A luminaire marketed as &quot;UGR&lt;19&quot; has that value under one set of assumed conditions — often a standard office room with a given reflectance and mounting height. Put the same fitting in a low-ceiling corridor viewed along its length and the actual glare can be considerably worse.</p>
+<p>The luminaire properties that genuinely help are: a deep cut-off angle (typically 30° to 40°), a low-luminance aperture, and a reflector finish that does not create a bright secondary image of the LED near the cut-off. A specular reflector gives higher optical efficiency but a brighter visible aperture at oblique angles; a faceted or satin reflector trades a few percent of efficiency for a much softer appearance.</p>
+<h2>Reflector material and finish</h2>
+<ul>
+<li><strong>Spun or die-cast aluminium with vacuum-metallised specular finish</strong> — highest efficiency, used where the beam needs to be tight and the fixture is aimed away from normal viewing angles.</li>
+<li><strong>Satin-anodised aluminium</strong> — diffuse, softer aperture, easier to keep cosmetically consistent across a batch.</li>
+<li><strong>Injection-moulded PC with metallised coating</strong> — low cost, but coating adhesion and heat distortion limit the lamp power it can sit above.</li>
+</ul>
+<p>For retrofit housings, the reflector is often the part that determines whether a new LED module is a drop-in replacement. A COB source has a much larger emitting area than the filament it replaces; dropping one into a reflector designed for a point source widens the beam and pushes light past the cut-off. Re-using an old reflector without re-measuring the distribution is a common source of failed glare compliance on retrofit projects.</p>
+<h2>Cut-off and the visible aperture</h2>
+<p>A deep recessed cone hides the source from standing observers. It also traps light and raises the housing temperature. A black baffle with a 40° cut-off is comfortable to look at but can cost 10 to 15% of delivered lumens. There is no free option here — the design choice is how much efficiency to trade for visual comfort in that specific application.</p>
+<p>For AR111 and GU10 retrofit housings, the trim ring is part of the optical system. A stepped or dark inner ring suppresses the bright ring reflection that otherwise draws the eye to the ceiling. It is a cheap part that has a disproportionate effect on perceived quality.</p>
+<h2>Measurements worth requiring</h2>
+<ul>
+<li>Polar intensity curve (C0 and C90 planes) and the field-to-beam ratio</li>
+<li>Luminance at 65° and 75° from nadir, which is what drives discomfort glare in open-plan spaces</li>
+<li>UGR table for the actual room size and mounting height, or the raw LDT/IES photometric file so it can be recalculated</li>
+<li>Colour-over-angle data for COB sources with a phosphor coating — some modules shift noticeably toward blue off-axis</li>
+<li>Cut-off angle measured on the assembled luminaire including the trim</li>
+</ul>
+<p>An IES or LDT file plus a physical sample viewed at 60° tells you more than a page of marketing numbers. If the supplier can only provide a beam angle and a lumen figure, the optical design has not been characterised.</p>
+<p>If you want the full parameter table rather than the summary, it is at <a href="https://illumielectric.com/led-strip-light-manufacturer/" rel="noopener">official site</a>.</p>
+<h2>More notes</h2>
+<ul><li><a href="https://coolaigit.github.io/led-strip-notes/ar111-and-gu10-housings-thermal-path-driver-space-and-retrof-20261123.html">ar111-and-gu10-housings-thermal-path-driver-space-and-retrof-20261123.html</a></li><li><a href="https://coolaigit.github.io/led-strip-notes/driver-placement-and-isolation-the-enclosure-decisions-that--20261120.html">driver-placement-and-isolation-the-enclosure-decisions-that--20261120.html</a></li><li><a href="https://coolaigit.github.io/led-strip-notes/led-neon-flex-bending-radius-ip-rating-and-the-failures-seen-20261115.html">led-neon-flex-bending-radius-ip-rating-and-the-failures-seen-20261115.html</a></li></ul>
+</article>
+</body>
+</html>
